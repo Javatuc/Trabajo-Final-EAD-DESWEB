@@ -1,0 +1,17 @@
+{
+  "name": "servicio-autores",
+  "version": "1.0.0",
+  "main": "servicio-autores.js",
+  "scripts": {
+    "start": "node servicio-autores.js",
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "description": "",
+  "dependencies": {
+    "axios": "^1.13.5",
+    "express": "^5.2.1"
+  }
+}
